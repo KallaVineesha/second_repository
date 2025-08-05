@@ -1,0 +1,3 @@
+Kalla vineesha
+3rd BCA-B
+DevOps is used for combining software development (Dev) and operations (Ops) teams
